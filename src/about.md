@@ -10,17 +10,21 @@ eleventyNavigation:
 
 Hello, I am Rosemary Davies!
 
-I am a seasoned Linux systems administrator with a strong DevOps focus, experienced in managing infrastructure across diverse environments at scale. I’ve learned to herd computers in different contexts. I have managed Windows lab environments and thousands of engineering servers! I enjoy the problem solving that comes with inheriting different ecosystems. I love automation (ansible) and scripting (bash/python) to drive reliability, performance, and efficiency. 
+I am a seasoned Linux systems administrator with a strong DevOps focus, experienced in managing infrastructure across diverse environments at scale. I’ve learned to herd computers in different contexts. I have managed Windows lab environments and thousands of engineering servers! I enjoy the problem solving that comes with inheriting different ecosystems. I love automation (ansible) and scripting (bash/python) to drive reliability, performance, and efficiency.
 
-I value curiosity, teamwork, and continuous learning. As someone who entered the field later than most, I prioritize accessibility and knowledge sharing. 
+I value curiosity, teamwork, and continuous learning. As someone who entered the field later than most, I prioritize accessibility and knowledge sharing.
 
 ![Frog Detective coding on a Lily58 keyboard](/assets/images/about/frog-detective-coding.jpg)
 
-I'm also aided by the world's 2nd best investigator, [Frog Detective](https://frogdetective.net/)! 
+I'm also aided by the world's 2nd best investigator, [Frog Detective](https://frogdetective.net/)!
 
 ## Contact Me
 
 You can connect with me on email at rosemary@computerpoetry.com or on [GitHub](https://github.com/In-Verse/).
+
+You can follow me on Mastodon at: https://infosec.exchange/@thyme
+
+If you like my work, you can also support me on [Ko-fi](https://ko-fi.com/upthyme).
 
 ## Cybersecurity
 
@@ -43,8 +47,8 @@ CTFs completed in 2026 include:
 - [Cloud Village CTF](https://www.cloud-village.org/)
 - [THEM?! 2026](https://themctf.com/)
 
-## Outside of Work 
+## Outside of Work
 
-I enjoy the creative side of computing (hence *computer poetry*). I'm a member of a shared Linux server [Tilde Town](https://tilde.town/) where I'm famous for my field of 450,000 rocks. I am a fan of the [School for Poetic Computation](https://sfpc.study/) and [WordHack](https://toddwords.com/wordhack/). 
+I enjoy the creative side of computing (hence *computer poetry*). I'm a member of a shared Linux server [Tilde Town](https://tilde.town/) where I'm famous for my field of 450,000 rocks. I am a fan of the [School for Poetic Computation](https://sfpc.study/) and [WordHack](https://toddwords.com/wordhack/).
 
 When I'm not sitting in front of a computer, you can find me picking up trash around different NYC neighborhoods with the [Pickup Pigeons](https://www.instagram.com/pickuppigeons/) on Thursdays and as a volunteer bike mechanic at the [Times Up!](https://timesup.bike/) bike co-op. My hobbies include paper engineering (pop-ups/movables), using my soroban (abacus), orienteering, and taking long walks in the city.
