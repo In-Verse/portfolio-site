@@ -1,0 +1,326 @@
+---
+layout: false
+permalink: /popup/
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pop-ups Pop-up in Pop-ups</title>
+    <style>
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        font-family: monospace;
+        background-color: #0c0c0c;
+      }
+
+      .container {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        min-width: 320px;
+      }
+
+      .main {
+        width: min(92vw, 720px);
+        box-sizing: border-box;
+        padding: 24px 12px;
+        text-align: center;
+        color: #f3dfa2;
+        font-size: 16px;
+      }
+
+      h1 {
+        letter-spacing: 4px;
+        color: #cc2219;
+        user-select: none;
+        margin: 0;
+        font-size: 42px;
+      }
+
+      h2 {
+        text-align: center;
+        margin: 1.5rem 0 0.75rem;
+        color: #efe6dd;
+        font-size: 1.1rem;
+      }
+
+      .light {
+        color: #efe6dd;
+        margin-top: 0.75rem;
+      }
+
+      .dialog-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 0.75rem;
+        margin: 0.5rem 0 1.2rem;
+      }
+
+      .dialog-grid button,
+      dialog button {
+        padding: 0.55rem 0.85rem;
+        background: #1a1a1a;
+        border: 1px solid #6d7275;
+        color: #efe6dd;
+        cursor: pointer;
+        font-family: inherit;
+      }
+
+      .dialog-grid button:hover,
+      dialog button:hover {
+        border-color: #7dbdc2;
+      }
+
+      dialog {
+        border: 0;
+        border-radius: 0.5rem;
+        padding: 1rem;
+        max-width: 800px;
+        width: min(90vw, 800px);
+        background: #111;
+        color: #efe6dd;
+      }
+
+      dialog::backdrop {
+        background: rgb(0 0 0 / 0.65);
+      }
+
+      /* I want it to be nice and flush */
+      .modal-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+      }
+
+      .modal-image {
+        margin-top: 1rem;
+      }
+
+      .modal-image img {
+        display: block;
+        max-width: 100%;
+        height: auto;
+      }
+
+      footer {
+        width: 100%;
+        text-align: center;
+        padding: 15px 0;
+        color: #6d7275;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="main">
+        <h1>Pop-Ups Pop-Up in Pop-Ups</h1>
+        <div>By upthyme</div>
+        <br>
+        <div class="light">For CurtisCon 0x01</div>
+
+        <h2>Intro</h2>
+        <div class="dialog-grid">
+          <button type="button" aria-haspopup="dialog" aria-controls="image-dialog-1" data-open-dialog="image-dialog-1">Open</button>
+        </div>
+
+        <h2>Pop-Ups???</h2>
+        <div class="dialog-grid">
+          <button type="button" aria-haspopup="dialog" aria-controls="image-dialog-2" data-open-dialog="image-dialog-2"></button>
+        </div>
+
+        <h2>What Exists</h2>
+        <div class="dialog-grid">
+          <button type="button" aria-haspopup="dialog" aria-controls="image-dialog-3" data-open-dialog="image-dialog-3">Open</button>
+        </div>
+
+        <h2>Computer pop-Ups in paper pop-ups shown through web pop-ups</h2>
+        <div class="dialog-grid">
+          <button type="button" aria-haspopup="dialog" aria-controls="image-dialog-4" data-open-dialog="image-dialog-4">Open</button>
+        </div>
+
+        <h2>Pop-ups are temporary</h2>
+        <div class="dialog-grid">
+          <button type="button" aria-haspopup="dialog" aria-controls="image-dialog-5" data-open-dialog="image-dialog-5">Open</button>
+        </div>
+
+        <h2>Pop-ups are nested</h2>
+        <div class="dialog-grid">
+          <button type="button" aria-haspopup="dialog" aria-controls="image-dialog-6" data-open-dialog="image-dialog-6">Open</button>
+        </div>
+
+        <h2>Pop-ups are targeted</h2>
+        <div class="dialog-grid">
+          <button type="button" aria-haspopup="dialog" aria-controls="image-dialog-7" data-open-dialog="image-dialog-7">Open</button>
+        </div>
+
+        <h2>Pop-ups are fun</h2>
+        <div class="dialog-grid">
+          <button type="button" aria-haspopup="dialog" aria-controls="image-dialog-8" data-open-dialog="image-dialog-8">Open</button>
+        </div>
+
+        <h2>Pop-ups are confusing</h2>
+        <div class="dialog-grid">
+          <button type="button" aria-haspopup="dialog" aria-controls="image-dialog-9" data-open-dialog="image-dialog-9">Open</button>
+        </div>
+
+        <h2>The future?</h2>
+        <div class="dialog-grid">
+          <button type="button" aria-haspopup="dialog" aria-controls="image-dialog-10" data-open-dialog="image-dialog-10">Open</button>
+        </div>
+      </div>
+      <h2>Thank you!</h2>
+        <div class="dialog-grid">
+          <button type="button" aria-haspopup="dialog" aria-controls="image-dialog-10" data-open-dialog="image-dialog-10">Open</button>
+        </div>
+      </div>
+
+      <footer>&copy; thyme★</footer>
+    </div>
+
+    <dialog id="image-dialog-1" aria-labelledby="image-dialog-title-1">
+      <div class="modal-header">
+        <h3 id="image-dialog-title-1">Image preview 1</h3>
+        <button type="button" data-close-dialog aria-label="Close image modal 1">Close</button>
+      </div>
+      <div class="modal-image">
+        <img src="/assets/images/test.png" alt="Preview image 1 from the repository" />
+      </div>
+    </dialog>
+
+    <dialog id="image-dialog-2" aria-labelledby="image-dialog-title-2">
+      <div class="modal-header">
+        <h3 id="image-dialog-title-2">Image preview 2</h3>
+        <button type="button" data-close-dialog aria-label="Close image modal 2">Close</button>
+      </div>
+      <div class="modal-image">
+        <img src="/assets/images/test.png" alt="Preview image 2 from the repository" />
+      </div>
+    </dialog>
+
+    <dialog id="image-dialog-3" aria-labelledby="image-dialog-title-3">
+      <div class="modal-header">
+        <h3 id="image-dialog-title-3">Image preview 3</h3>
+        <button type="button" data-close-dialog aria-label="Close image modal 3">Close</button>
+      </div>
+      <div class="modal-image">
+        <img src="/assets/images/test.png" alt="Preview image 3 from the repository" />
+      </div>
+    </dialog>
+
+    <dialog id="image-dialog-4" aria-labelledby="image-dialog-title-4">
+      <div class="modal-header">
+        <h3 id="image-dialog-title-4">Image preview 4</h3>
+        <button type="button" data-close-dialog aria-label="Close image modal 4">Close</button>
+      </div>
+      <div class="modal-image">
+        <img src="/assets/images/test.png" alt="Preview image 4 from the repository" />
+      </div>
+    </dialog>
+
+    <dialog id="image-dialog-5" aria-labelledby="image-dialog-title-5">
+      <div class="modal-header">
+        <h3 id="image-dialog-title-5">Image preview 5</h3>
+        <button type="button" data-close-dialog aria-label="Close image modal 5">Close</button>
+      </div>
+      <div class="modal-image">
+        <img src="/assets/images/test.png" alt="Preview image 5 from the repository" />
+      </div>
+    </dialog>
+
+    <dialog id="image-dialog-6" aria-labelledby="image-dialog-title-6">
+      <div class="modal-header">
+        <h3 id="image-dialog-title-6">Image preview 6</h3>
+        <button type="button" data-close-dialog aria-label="Close image modal 6">Close</button>
+      </div>
+      <div class="modal-image">
+        <img src="/assets/images/test.png" alt="Preview image 6 from the repository" />
+      </div>
+    </dialog>
+
+    <dialog id="image-dialog-7" aria-labelledby="image-dialog-title-7">
+      <div class="modal-header">
+        <h3 id="image-dialog-title-7">Image preview 7</h3>
+        <button type="button" data-close-dialog aria-label="Close image modal 7">Close</button>
+      </div>
+      <div class="modal-image">
+        <img src="/assets/images/test.png" alt="Preview image 7 from the repository" />
+      </div>
+    </dialog>
+
+    <dialog id="image-dialog-8" aria-labelledby="image-dialog-title-8">
+      <div class="modal-header">
+        <h3 id="image-dialog-title-8">Image preview 8</h3>
+        <button type="button" data-close-dialog aria-label="Close image modal 8">Close</button>
+      </div>
+      <div class="modal-image">
+        <img src="/assets/images/test.png" alt="Preview image 8 from the repository" />
+      </div>
+    </dialog>
+
+    <dialog id="image-dialog-9" aria-labelledby="image-dialog-title-9">
+      <div class="modal-header">
+        <h3 id="image-dialog-title-9">Image preview 9</h3>
+        <button type="button" data-close-dialog aria-label="Close image modal 9">Close</button>
+      </div>
+      <div class="modal-image">
+        <img src="/assets/images/test.png" alt="Preview image 9 from the repository" />
+      </div>
+    </dialog>
+
+    <dialog id="image-dialog-10" aria-labelledby="image-dialog-title-10">
+      <div class="modal-header">
+        <h3 id="image-dialog-title-10">Image preview 10</h3>
+        <button type="button" data-close-dialog aria-label="Close image modal 10">Close</button>
+      </div>
+      <div class="modal-image">
+        <img src="/assets/images/test.png" alt="Preview image 10 from the repository" />
+      </div>
+    </dialog>
+
+    <script>
+      const openButtons = document.querySelectorAll("[data-open-dialog]");
+      const dialogs = document.querySelectorAll("dialog");
+
+      openButtons.forEach((button) => {
+        button.addEventListener("click", () => {
+          const dialogId = button.getAttribute("data-open-dialog");
+          const dialog = document.getElementById(dialogId);
+          if (dialog) {
+            dialog.showModal();
+          }
+        });
+      });
+
+      dialogs.forEach((dialog) => {
+        const closeButton = dialog.querySelector("[data-close-dialog]");
+        if (closeButton) {
+          closeButton.addEventListener("click", () => {
+            dialog.close();
+          });
+        }
+
+        dialog.addEventListener("click", (event) => {
+          const rect = dialog.getBoundingClientRect();
+          const isInDialog =
+            rect.top <= event.clientY &&
+            event.clientY <= rect.top + rect.height &&
+            rect.left <= event.clientX &&
+            event.clientX <= rect.left + rect.width;
+
+          if (!isInDialog) {
+            dialog.close();
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
