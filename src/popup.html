@@ -52,6 +52,18 @@ permalink: /popup/
         font-size: 1.1rem;
       }
 
+      /* This should only be used for the modal headers */
+      h3 {
+        text-align: center;
+        font-size: 3rem;
+      }
+
+      .modal-body {
+        margin-top: 0.75rem;
+        font-size: 2rem;
+        color: #efe6dd;
+      }
+
       .light {
         color: #efe6dd;
         margin-top: 0.75rem;
@@ -80,8 +92,9 @@ permalink: /popup/
       }
 
       dialog {
-        border: 0;
+        border: 0.5;
         border-radius: 0.5rem;
+        border-color: wheat;
         padding: 1rem;
         max-width: 800px;
         width: min(90vw, 800px);
@@ -93,6 +106,12 @@ permalink: /popup/
         background: rgb(0 0 0 / 0.65);
       }
 
+      .modal {
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        z-index: 10; /* Ensure the modal is above other content */
+      }
       /* I want it to be nice and flush */
       .modal-header {
         display: flex;
@@ -117,6 +136,17 @@ permalink: /popup/
         padding: 15px 0;
         color: #6d7275;
       }
+
+      li {
+        list-style-type: none;
+        margin: 0.5rem 0;
+        
+      }
+
+      /* Always good to have because it makes sizing easier to manage */
+      *, *::after, *::before {
+        box-sizing: border-box;
+      }
     </style>
   </head>
   <body>
@@ -134,7 +164,7 @@ permalink: /popup/
 
         <h2>Pop-Ups???</h2>
         <div class="dialog-grid">
-          <button type="button" aria-haspopup="dialog" aria-controls="image-dialog-2" data-open-dialog="image-dialog-2"></button>
+          <button type="button" aria-haspopup="dialog" aria-controls="image-dialog-2" data-open-dialog="image-dialog-2">Open</button>
         </div>
 
         <h2>What Exists</h2>
@@ -142,32 +172,32 @@ permalink: /popup/
           <button type="button" aria-haspopup="dialog" aria-controls="image-dialog-3" data-open-dialog="image-dialog-3">Open</button>
         </div>
 
-        <h2>Computer pop-Ups in paper pop-ups shown through web pop-ups</h2>
+        <h2>Pop-ups are temporary</h2>
         <div class="dialog-grid">
           <button type="button" aria-haspopup="dialog" aria-controls="image-dialog-4" data-open-dialog="image-dialog-4">Open</button>
         </div>
 
-        <h2>Pop-ups are temporary</h2>
+        <h2>Pop-ups are nested</h2>
         <div class="dialog-grid">
           <button type="button" aria-haspopup="dialog" aria-controls="image-dialog-5" data-open-dialog="image-dialog-5">Open</button>
         </div>
 
-        <h2>Pop-ups are nested</h2>
+        <h2>Pop-ups are targeted</h2>
         <div class="dialog-grid">
           <button type="button" aria-haspopup="dialog" aria-controls="image-dialog-6" data-open-dialog="image-dialog-6">Open</button>
         </div>
 
-        <h2>Pop-ups are targeted</h2>
+        <h2>Pop-ups are fun</h2>
         <div class="dialog-grid">
           <button type="button" aria-haspopup="dialog" aria-controls="image-dialog-7" data-open-dialog="image-dialog-7">Open</button>
         </div>
 
-        <h2>Pop-ups are fun</h2>
+        <h2>Pop-ups are confusing</h2>
         <div class="dialog-grid">
           <button type="button" aria-haspopup="dialog" aria-controls="image-dialog-8" data-open-dialog="image-dialog-8">Open</button>
         </div>
 
-        <h2>Pop-ups are confusing</h2>
+        <h2>Yay pop-ups!</h2>
         <div class="dialog-grid">
           <button type="button" aria-haspopup="dialog" aria-controls="image-dialog-9" data-open-dialog="image-dialog-9">Open</button>
         </div>
@@ -176,10 +206,25 @@ permalink: /popup/
         <div class="dialog-grid">
           <button type="button" aria-haspopup="dialog" aria-controls="image-dialog-10" data-open-dialog="image-dialog-10">Open</button>
         </div>
-      </div>
-      <h2>Thank you!</h2>
+
+        <h2>Thank you!</h2>
         <div class="dialog-grid">
-          <button type="button" aria-haspopup="dialog" aria-controls="image-dialog-10" data-open-dialog="image-dialog-10">Open</button>
+          <button type="button" aria-haspopup="dialog" aria-controls="image-dialog-11" data-open-dialog="image-dialog-11">Open</button>
+        </div>
+
+        <div class="light">
+            <br>
+        <p>You can find me:</p>
+        <ul>
+          <li>Website: computerpoetry.com</li>
+          <li>Mastodon: infosec.exchange/@thyme</li>
+          <li>Instagram: instagram.com/popupthyme</li>
+        </ul>
+        <br>
+        <p>
+          I'm actively looking for work (Linux sysadmin, cybersecurity, devops) with 5 years experience in IT.
+        </p>
+
         </div>
       </div>
 
@@ -188,102 +233,131 @@ permalink: /popup/
 
     <dialog id="image-dialog-1" aria-labelledby="image-dialog-title-1">
       <div class="modal-header">
-        <h3 id="image-dialog-title-1">Image preview 1</h3>
+        <h3 id="image-dialog-title-1">Hello!</h3>
         <button type="button" data-close-dialog aria-label="Close image modal 1">Close</button>
       </div>
+          <div class="modal-body">
+            Im a Linux sysadmin and a paper engineer. I ran the Pop-Up Village at Hackers on Planet Earth (HOPE)! 
+          </div>
       <div class="modal-image">
-        <img src="/assets/images/test.png" alt="Preview image 1 from the repository" />
+        <img src="/assets/images/popups-presentation/popup-village.jpg" alt="Pop-up village at HOPE, Hackers on Planet Earth!" />
       </div>
     </dialog>
 
     <dialog id="image-dialog-2" aria-labelledby="image-dialog-title-2">
       <div class="modal-header">
-        <h3 id="image-dialog-title-2">Image preview 2</h3>
+        <h3 id="image-dialog-title-2">What even is a pop-up?</h3>
         <button type="button" data-close-dialog aria-label="Close image modal 2">Close</button>
       </div>
       <div class="modal-image">
-        <img src="/assets/images/test.png" alt="Preview image 2 from the repository" />
+        <img src="/assets/images/popups-presentation/popup-shop.jpg" alt="Popup shop image for a temporary store that sells vintage clothing" />
       </div>
     </dialog>
 
     <dialog id="image-dialog-3" aria-labelledby="image-dialog-title-3">
       <div class="modal-header">
-        <h3 id="image-dialog-title-3">Image preview 3</h3>
+        <h3 id="image-dialog-title-3">Paper Pop-ups & Computers</h3>
         <button type="button" data-close-dialog aria-label="Close image modal 3">Close</button>
       </div>
       <div class="modal-image">
-        <img src="/assets/images/test.png" alt="Preview image 3 from the repository" />
+        <img src="/assets/images/popups-presentation/popup-computer-cd.jpg" alt="Paper pop-ups visualized in a Japanese videogame" />
+        <img src="/assets/images/popups-presentation/popup-computer-book.jpg" alt="80s pop-up book about computing" />
       </div>
     </dialog>
 
     <dialog id="image-dialog-4" aria-labelledby="image-dialog-title-4">
       <div class="modal-header">
-        <h3 id="image-dialog-title-4">Image preview 4</h3>
+        <h3 id="image-dialog-title-4">Pop-ups are temporary</h3>
+          <div class="modal-body">
+            Draw your own computer pop-up with water. The base and the structure is waterproofed.
+          </div>
         <button type="button" data-close-dialog aria-label="Close image modal 4">Close</button>
       </div>
       <div class="modal-image">
-        <img src="/assets/images/test.png" alt="Preview image 4 from the repository" />
+        <img src="/assets/images/popups-presentation/popup-water.jpg" alt="Pop-up with waterr" />
       </div>
     </dialog>
 
     <dialog id="image-dialog-5" aria-labelledby="image-dialog-title-5">
       <div class="modal-header">
-        <h3 id="image-dialog-title-5">Image preview 5</h3>
+        <h3 id="image-dialog-title-5">Pop-ups are nested</h3>
+          <div class="modal-body">
+            Waterfall card that displays how pop-ups are often pop-under or pop-over each-other.
+          </div>
         <button type="button" data-close-dialog aria-label="Close image modal 5">Close</button>
       </div>
       <div class="modal-image">
-        <img src="/assets/images/test.png" alt="Preview image 5 from the repository" />
+        <img src="/assets/images/popups-presentation/popup-waterfall.jpg" alt="Waterfall type pop-up card with doodled cute characters." />
       </div>
     </dialog>
 
     <dialog id="image-dialog-6" aria-labelledby="image-dialog-title-6">
       <div class="modal-header">
-        <h3 id="image-dialog-title-6">Image preview 6</h3>
+        <h3 id="image-dialog-title-6">Pop-ups are targeted</h3>
         <button type="button" data-close-dialog aria-label="Close image modal 6">Close</button>
       </div>
+      <div class="modal-body">
+        Origami preliminary fold with opposing planes.
+      </div>
       <div class="modal-image">
-        <img src="/assets/images/test.png" alt="Preview image 6 from the repository" />
+        <img src="/assets/images/popups-presentation/origami-book.jpg" alt="The teacher at Center for Book Arts holding up the origami book" />
+        <img src="/assets/images/popups-presentation/popup-targeted.jpg" alt="Paper pop-ups in a origami preliminary fold that show targeted ads toward a Linux user" />
       </div>
     </dialog>
 
     <dialog id="image-dialog-7" aria-labelledby="image-dialog-title-7">
       <div class="modal-header">
-        <h3 id="image-dialog-title-7">Image preview 7</h3>
+        <h3 id="image-dialog-title-7" class="modal-header">Pop-ups are fun</h3>
         <button type="button" data-close-dialog aria-label="Close image modal 7">Close</button>
       </div>
       <div class="modal-image">
-        <img src="/assets/images/test.png" alt="Preview image 7 from the repository" />
+        <img src="/assets/images/popups-presentation/hack-frontside.jpg" alt="Pop-up inspired by Hackers featuring the virus screen" />
+        <img src="/assets/images/popups-presentation/hack-backside.jpg" alt="Pop-up inspired by Hackers featuring the virus screen" />
       </div>
     </dialog>
 
     <dialog id="image-dialog-8" aria-labelledby="image-dialog-title-8">
       <div class="modal-header">
-        <h3 id="image-dialog-title-8">Image preview 8</h3>
+        <h3 id="image-dialog-title-8">Pop-ups are confusing</h3>
         <button type="button" data-close-dialog aria-label="Close image modal 8">Close</button>
       </div>
       <div class="modal-image">
-        <img src="/assets/images/test.png" alt="Preview image 8 from the repository" />
+        <img src="/assets/images/popups-presentation/popup-wing.jpg" alt="Pop-up with wingdings font" />
       </div>
     </dialog>
 
     <dialog id="image-dialog-9" aria-labelledby="image-dialog-title-9">
       <div class="modal-header">
-        <h3 id="image-dialog-title-9">Image preview 9</h3>
+        <h3 id="image-dialog-title-9">Yay pop-ups!</h3>
         <button type="button" data-close-dialog aria-label="Close image modal 9">Close</button>
       </div>
       <div class="modal-image">
-        <img src="/assets/images/test.png" alt="Preview image 9 from the repository" />
+        <img src="/assets/images/popups-presentation/popup-scary.png" alt="YouTuber showing a pop-up in a thumbnail" />
       </div>
     </dialog>
 
     <dialog id="image-dialog-10" aria-labelledby="image-dialog-title-10">
       <div class="modal-header">
-        <h3 id="image-dialog-title-10">Image preview 10</h3>
+        <h3 id="image-dialog-title-10">The future?</h3>
         <button type="button" data-close-dialog aria-label="Close image modal 10">Close</button>
       </div>
-      <div class="modal-image">
-        <img src="/assets/images/test.png" alt="Preview image 10 from the repository" />
+      <ul class="modal-body">
+        <li>Do this talk in a store pop-up</li>
+        <li>Make more computer pop-ups and do another talk</li>
+      </ul>
+    </dialog>
+    
+    <dialog id="image-dialog-11" aria-labelledby="image-dialog-title-11">
+      <div class="modal-header">
+        <h3 id="image-dialog-title-11">Thanks to all the support!</h3>
+        <button type="button" data-close-dialog aria-label="Close image modal 11">Close</button>
       </div>
+      <ul class="modal-body">
+        <li>My partner Evan</li>
+        <li>NYC2600, HOPE, Center for Book Arts, Hack Manhattan</li>
+        <li>I-baLL, QwertyPants, joevdotsavage</li>
+        <li>CurtisCon</li>
+      </ul>
     </dialog>
 
     <script>
@@ -319,6 +393,8 @@ permalink: /popup/
           if (!isInDialog) {
             dialog.close();
           }
+          // Cant we also do this with modal.classList.remote('active') and re-enable with modal.classList.add('active')?
+          // Well the built-in element method is fine enough.... I don't need to understand everything. My web dev takes the back burner.
         });
       });
     </script>
