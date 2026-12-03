@@ -8,7 +8,7 @@ eleventyNavigation:
 
 # About Me
 
-Hello, I am Rosemary Davies!
+Hello, I am Rosemary!
 
 I am a seasoned Linux systems administrator with a strong DevOps focus, experienced in managing infrastructure across diverse environments at scale. I’ve learned to herd computers in different contexts. I have managed Windows lab environments and thousands of engineering servers! I enjoy the problem solving that comes with inheriting different ecosystems. I love automation (ansible) and scripting (bash/python) to drive reliability, performance, and efficiency.
 
@@ -20,9 +20,9 @@ I'm also aided by the world's 2nd best investigator, [Frog Detective](https://fr
 
 ## Contact Me
 
-You can connect with me on email at rosemary@computerpoetry.com or on [GitHub](https://github.com/In-Verse/).
+You can connect with me on email at rosemary@computerpoetry.com .
 
-You can follow me on Mastodon at: https://infosec.exchange/@thyme
+I am slowly building out a social media presence. You can follow me on [Mastodon](https://infosec.exchange/@thyme) and on [GitHub](https://github.com/In-Verse/) 
 
 If you like my work, you can also support me on [Ko-fi](https://ko-fi.com/upthyme).
 
