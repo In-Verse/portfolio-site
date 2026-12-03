@@ -143,10 +143,10 @@ permalink: /popup/
 			}
 
 			/* Link highlighting */
-      /* https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Text_styling/Styling_links */
+			/* https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Text_styling/Styling_links */
 
 			a {
-        color: #7dbdc2;
+				color: #7dbdc2;
 				text-decoration: underline;
 				text-underline-offset: 3px;
 				transition: all 0.2s ease;
@@ -163,7 +163,7 @@ permalink: /popup/
 				outline-offset: 2px;
 			}
 
-      /* I know I should also have a:visited too */
+			/* I know I should also have a:visited too */
 
 			/* Always good to have because it makes sizing easier to manage */
 			*,
@@ -178,7 +178,9 @@ permalink: /popup/
 			<div class="main">
 				<h1>Pop-Ups Pop-Up in Pop-Ups</h1>
 				<p>By upthyme</p>
-				<p class="light">For <a href="https://curtiscon.org">CurtisCon 0x01</a></p>
+				<p class="light">
+					For <a href="https://curtiscon.org">CurtisCon 0x01</a>
+				</p>
 				<p class="dark">
 					Pop-Ups Pop-Up in Pop-Ups is short for... computer pop-ups visualized
 					in paper pop-ups shown through a web pop-up presentation
@@ -353,7 +355,7 @@ permalink: /popup/
 				type="button"
 				data-close-dialog
 				aria-label="Close image modal 1"
-				style="position: absolute; top: 0.5rem; right: 0.5rem;"
+				style="position: absolute; top: 0.5rem; right: 0.5rem"
 			>
 				Close
 			</button>
@@ -375,11 +377,12 @@ permalink: /popup/
 				type="button"
 				data-close-dialog
 				aria-label="Close image modal 2"
-				style="position: absolute; top: 0.5rem; right: 0.5rem;"
+				style="position: absolute; top: 0.5rem; right: 0.5rem"
 			>
 				Close
 			</button>
 			<h3 id="image-dialog-title-2">What even is a pop-up?</h3>
+			<div class="modal-body">The word "pop-up" is an ambiguous word!</div>
 			<div class="modal-image">
 				<img
 					src="/assets/images/popups-presentation/popup-shop.jpg"
@@ -393,11 +396,15 @@ permalink: /popup/
 				type="button"
 				data-close-dialog
 				aria-label="Close image modal 3"
-				style="position: absolute; top: 0.5rem; right: 0.5rem;"
+				style="position: absolute; top: 0.5rem; right: 0.5rem"
 			>
 				Close
 			</button>
 			<h3 id="image-dialog-title-3">Paper Pop-ups & Computers</h3>
+			<div class="modal-body">
+				There have been paper pop-ups about computers... and even virtual
+				pop-ups!
+			</div>
 			<div class="modal-image">
 				<img
 					src="/assets/images/popups-presentation/popup-computer-cd.jpg"
@@ -415,20 +422,24 @@ permalink: /popup/
 				type="button"
 				data-close-dialog
 				aria-label="Close image modal 4"
-				style="position: absolute; top: 0.5rem; right: 0.5rem;"
+				style="position: absolute; top: 0.5rem; right: 0.5rem"
 			>
 				Close
 			</button>
 			<h3 id="image-dialog-title-4">Pop-ups are temporary</h3>
 			<div class="modal-body">
-				Draw your own computer pop-up with water. The base and the structure
-				is waterproofed.
+				Pop-ups aren't intended to exist for long. Draw your own computer pop-up
+				with water and watch it fade away.
 			</div>
 			<div class="modal-image">
 				<img
 					src="/assets/images/popups-presentation/popup-water.jpg"
 					alt="Pop-up with waterr"
 				/>
+			</div>
+			<div class="modal-body">
+				The base and structure is waterproofed through a combination of
+				packaging tape and lamination.
 			</div>
 		</dialog>
 
@@ -437,14 +448,14 @@ permalink: /popup/
 				type="button"
 				data-close-dialog
 				aria-label="Close image modal 5"
-				style="position: absolute; top: 0.5rem; right: 0.5rem;"
+				style="position: absolute; top: 0.5rem; right: 0.5rem"
 			>
 				Close
 			</button>
 			<h3 id="image-dialog-title-5">Pop-ups are nested</h3>
 			<div class="modal-body">
-				Waterfall card that displays how pop-ups are often pop-under or
-				pop-over each-other.
+				Pop-ups are often layered ontop of each other. This card displays how
+				the windows pop-under and pop-over each-other.
 			</div>
 			<div class="modal-image">
 				<img
@@ -459,22 +470,31 @@ permalink: /popup/
 				type="button"
 				data-close-dialog
 				aria-label="Close image modal 6"
-				style="position: absolute; top: 0.5rem; right: 0.5rem;"
+				style="position: absolute; top: 0.5rem; right: 0.5rem"
 			>
 				Close
 			</button>
 			<h3 id="image-dialog-title-6">Pop-ups are targeted</h3>
 			<div class="modal-body">
-				Origami preliminary fold with opposing planes.
+				Pop-ups are targeted to the specific user with digital fingerprinting.
+			</div>
+			<div class="modal-image">
+				<img
+					src="/assets/images/popups-presentation/popup-targeted.jpg"
+					alt="Paper pop-ups in a origami preliminary fold that show targeted ads toward a Linux user"
+				/>
+			</div>
+			<div class="modal-body">
+				The origami preliminary fold creates 2 paper pop-ups from just 3
+				creases.
+				<br />
+				<br />
+				We can work with the opposing planes to create a pop-up window that comes together in a unique way.
 			</div>
 			<div class="modal-image">
 				<img
 					src="/assets/images/popups-presentation/origami-book.jpg"
 					alt="The teacher at Center for Book Arts holding up the origami book"
-				/>
-				<img
-					src="/assets/images/popups-presentation/popup-targeted.jpg"
-					alt="Paper pop-ups in a origami preliminary fold that show targeted ads toward a Linux user"
 				/>
 			</div>
 		</dialog>
@@ -484,11 +504,15 @@ permalink: /popup/
 				type="button"
 				data-close-dialog
 				aria-label="Close image modal 7"
-				style="position: absolute; top: 0.5rem; right: 0.5rem;"
+				style="position: absolute; top: 0.5rem; right: 0.5rem"
 			>
 				Close
 			</button>
 			<h3 id="image-dialog-title-7">Pop-ups are fun</h3>
+			<div class="modal-body">
+				Pop-ups can have fun visuals, like this one inspired by the movie
+				<i>Hackers</i>. The virus screen pop-up has a paper circuit underneath to light it up.
+			</div>
 			<div class="modal-image">
 				<img
 					src="/assets/images/popups-presentation/hack-frontside.jpg"
@@ -506,11 +530,16 @@ permalink: /popup/
 				type="button"
 				data-close-dialog
 				aria-label="Close image modal 8"
-				style="position: absolute; top: 0.5rem; right: 0.5rem;"
+				style="position: absolute; top: 0.5rem; right: 0.5rem"
 			>
 				Close
 			</button>
 			<h3 id="image-dialog-title-8">Pop-ups are confusing</h3>
+			<div class="modal-body">
+				Pop-ups seemingly offer you free trips and prizes - but click on them,
+				and be disappointed. Wingdings font is used to show how confusing this
+				is to the user.
+			</div>
 			<div class="modal-image">
 				<img
 					src="/assets/images/popups-presentation/popup-wing.jpg"
@@ -524,7 +553,7 @@ permalink: /popup/
 				type="button"
 				data-close-dialog
 				aria-label="Close image modal 9"
-				style="position: absolute; top: 0.5rem; right: 0.5rem;"
+				style="position: absolute; top: 0.5rem; right: 0.5rem"
 			>
 				Close
 			</button>
@@ -542,13 +571,17 @@ permalink: /popup/
 				type="button"
 				data-close-dialog
 				aria-label="Close image modal 10"
-				style="position: absolute; top: 0.5rem; right: 0.5rem;"
+				style="position: absolute; top: 0.5rem; right: 0.5rem"
 			>
 				Close
 			</button>
 			<h3 id="image-dialog-title-10">The future?</h3>
 			<ul class="modal-body">
-				<li>Do this talk in a store/museum/event pop-up so that it is Pop-Ups Pop-Up in Pop-Ups at a Pop-Up</li>
+				<li>
+					Do this talk in a store/museum/event pop-up so that it is Pop-Ups
+					Pop-Up in Pop-Ups at a Pop-Up
+				</li>
+				<br />
 				<li>Make more computer pop-ups and do this talk again!</li>
 			</ul>
 		</dialog>
@@ -558,7 +591,7 @@ permalink: /popup/
 				type="button"
 				data-close-dialog
 				aria-label="Close image modal 11"
-				style="position: absolute; top: 0.5rem; right: 0.5rem;"
+				style="position: absolute; top: 0.5rem; right: 0.5rem"
 			>
 				Close
 			</button>
